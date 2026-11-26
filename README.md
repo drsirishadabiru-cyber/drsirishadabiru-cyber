@@ -3,6 +3,8 @@
 **Technical Writer | Documentation Leader | 
 Content Strategist | AI Adoption Lead | Ph.D. in Computational Linguistics**
 
+[View My Professional Portfolio](https://drsirishadabiru-cyber.github.io/sirisha-portfolio/) | [Connect on LinkedIn](https://www.linkedin.com/in/sirisha-dabiru/)
+
 ## About Me
 
 I am a technical communication professional with over 
