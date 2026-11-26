@@ -56,16 +56,6 @@ efficiency, and user experience.
 - Camtasia and Snagit
 - Microsoft Office
 
-## Professional Portfolio
+---
 
-Explore my documentation samples, professional 
-experience, AI initiatives, and achievements.
-
-[View My Portfolio](https://drsirishadabiru-cyber.github.io/sirisha-portfolio/)
-
-## Connect with Me
-
-[LinkedIn](https://www.linkedin.com/in/sirisha-dabiru/)
-
-Based in Bengaluru, India | Open to remote 
-and global opportunities.
+**Open to opportunities:** Remote | Global | Bengaluru | Hyderabad
